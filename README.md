@@ -14,6 +14,7 @@ license: mit
 
 > Multi-dimensional NLP platform combining fine-tuned BERT, FAISS vector search, LangChain RAG, Plutchik emotion profiling, cognitive distortion detection, and validated clinical instruments — with a gamified React frontend, multilingual voice I/O, and a CBT-trained AI companion.
 
+**🌐 Live Demo:** [mindguard-delta.vercel.app](https://mindguard-delta.vercel.app)
 **💻 GitHub:** [github.com/yanaix10/MindGuard](https://github.com/yanaix10/MindGuard)
 
 ---
